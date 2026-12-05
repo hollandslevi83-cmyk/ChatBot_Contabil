@@ -89,4 +89,4 @@ HTML5, CSS3 e JavaScript (ES6+), sem dependências.
 
 ## Autoria
 
-Desenvolvido por **SEU NOME** · SEU CURSO · SUA INSTITUIÇÃO · 2026
+Desenvolvido por **LEVI LAEL H. DA SILVA** · CIÊNCIA DA COMPUTAÇÃO · UNINASSAU · 2026
