@@ -2,7 +2,7 @@
 
 Protótipo de chatbot com aparência de WhatsApp (modo escuro) que faz o **primeiro atendimento** de um escritório de contabilidade. Projeto desenvolvido como trabalho de faculdade.
 
-🔗 **Demonstração:** `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`
+🔗 **Demonstração:** `(https://hollandslevi83-cmyk.github.io/ChatBot_Contabil/)`
 
 ## O problema
 
